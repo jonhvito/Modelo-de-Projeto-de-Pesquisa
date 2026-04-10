@@ -1,0 +1,268 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[hidelinks]{hyperref}
+\usepackage[scaled=0.95]{helvet}
+\geometry{a4paper, margin=2.5cm}
+
+\newcommand{\Instituicao}{Universidade Federal da Paraíba}
+\newcommand{\ProReitoria}{Pró-Reitoria de Pós-Graduação e Pesquisa}
+\newcommand{\Coordenacao}{Coordenação Geral de Programas Acadêmicos e de Iniciação Científica}
+\newcommand{\Programa}{PIBIC/PIVIC}
+\newcommand{\Vigencia}{2026--2027}
+\newcommand{\CidadeAno}{João Pessoa -- PB \\ 2026}
+\newcommand{\ProjetoTitulo}{TODO: inserir o título do projeto}
+\newcommand{\ProjetoTitle}{TODO: insert the project title in English}
+\newcommand{\PlanoTitulo}{TODO: inserir o título do plano de trabalho}
+\newcommand{\PlanoTitle}{TODO: insert the work plan title in English}
+\newcommand{\ODS}{TODO: informar número do ODS ou "Nenhum"}
+\newcommand{\Orientador}{TODO: nome do(a) orientador(a)}
+\newcommand{\Departamento}{TODO: departamento/programa}
+\newcommand{\Campus}{TODO: campus}
+
+\newcommand{\CampoInfo}[2]{
+    \vspace{0.8em}
+    \noindent\textbf{#1}\\
+    #2
+    \vspace{0.4em}
+}
+
+\begin{document}
+\pagestyle{plain}
+\hypersetup{pageanchor=false}
+
+\begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+    \sffamily
+
+    \begin{minipage}[c]{0.16\linewidth}
+        \centering
+        \includegraphics[height=2.7cm]{assets/brasao-colorido.png}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{0.54\linewidth}
+        \centering\footnotesize\bfseries
+        \MakeUppercase{\Instituicao}\\
+        \MakeUppercase{\ProReitoria}\\[0.4em]
+        \MakeUppercase{\Coordenacao}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{0.24\linewidth}
+        \centering
+        \includegraphics[height=1.7cm]{assets/logo_cnpq.png}
+    \end{minipage}
+
+    \vspace{2.5cm}
+
+    {\small\bfseries
+    \MakeUppercase{Programa Institucional de Bolsas de Iniciação Científica (PIBIC/CNPq/UFPB) e}\\
+    \MakeUppercase{de Voluntários de Iniciação Científica (PIVIC)}}
+
+    \vspace{1.5cm}
+
+    {\normalsize\bfseries
+    \MakeUppercase{Processo seletivo de bolsas para a vigência \Vigencia}}
+
+    \vspace{2.2cm}
+
+    {\normalsize\bfseries\MakeUppercase{Título do Projeto}}
+
+    \vspace{0.6cm}
+
+    {\Large\bfseries \ProjetoTitulo}
+
+    \vspace{1.8cm}
+
+    {\normalsize\bfseries\MakeUppercase{Título do Plano de Trabalho}}
+
+    \vspace{0.6cm}
+
+    {\large\bfseries \PlanoTitulo}
+
+    \vspace{1.8cm}
+
+    {\normalsize\bfseries\MakeUppercase{Programa: \Programa}}
+
+    \vfill
+
+    {\normalsize\bfseries \CidadeAno}
+\end{titlepage}
+\hypersetup{pageanchor=true}
+
+\tableofcontents
+\newpage
+
+\section*{Dados Gerais}
+\addcontentsline{toc}{section}{Dados Gerais}
+
+\CampoInfo{Projeto: título (até 400 caracteres)}{\ProjetoTitulo}
+\CampoInfo{Projeto: title (até 400 caracteres)}{\ProjetoTitle}
+\CampoInfo{Plano: título (até 400 caracteres)}{\PlanoTitulo}
+\CampoInfo{Plano: title (até 400 caracteres)}{\PlanoTitle}
+\CampoInfo{ODS relacionado}{\ODS}
+\CampoInfo{Orientador(a)}{\Orientador}
+\CampoInfo{Departamento/Programa}{\Departamento}
+\CampoInfo{Campus}{\Campus}
+
+\section{Projeto de Pesquisa}
+
+\subsection{Palavras-chave}
+TODO: inserir até 6 descritores separados por ponto.
+
+\subsection{Keywords}
+TODO: insert up to 6 descriptors in English, separated by periods.
+
+\subsection{Descrição resumida}
+\textit{Limite sugerido pelo tutorial: até 15.000 caracteres.}
+
+TODO: resumir a subárea, contextualizar o tema e o objeto de investigação, indicar referências teóricas mais relevantes, apresentar perguntas de pesquisa e objetivo geral.
+
+\subsection{Abstract}
+\textit{Suggested limit: up to 15,000 characters.}
+
+TODO: write the English abstract aligned with the Portuguese summary.
+
+\subsection{Introdução/Justificativa}
+\textit{Limite sugerido pelo tutorial: até 15.000 caracteres.}
+
+TODO:
+\begin{itemize}[leftmargin=1.5em]
+    \item situar o nicho e o objeto de investigação;
+    \item indicar estado da arte e resultados anteriores;
+    \item mostrar o diferencial da pesquisa;
+    \item explicitar o que ela acrescenta à área;
+    \item indicar benefícios esperados para ensino-aprendizagem;
+    \item apontar retorno para cursos, programas e professores da UFPB.
+\end{itemize}
+
+\subsection{Objetivos}
+\textit{Limite sugerido pelo tutorial: até 15.000 caracteres.}
+
+\textbf{Objetivo geral}\\
+TODO.
+
+\vspace{0.5em}
+\textbf{Objetivos específicos}
+\begin{itemize}[leftmargin=1.5em]
+    \item TODO.
+    \item TODO.
+    \item TODO.
+\end{itemize}
+
+\subsection{Metodologia}
+\textit{Limite sugerido pelo tutorial: até 15.000 caracteres.}
+
+TODO:
+\begin{itemize}[leftmargin=1.5em]
+    \item classificar a natureza da pesquisa;
+    \item indicar métodos e instrumentos;
+    \item descrever etapas de execução;
+    \item relacionar ações ao cronograma;
+    \item manter coerência com objetivos e problema de pesquisa.
+\end{itemize}
+
+\subsection{Referências}
+\textit{Limite sugerido pelo tutorial: até 15.000 caracteres.}
+
+TODO: listar apenas referências citadas no texto, em conformidade com a ABNT.
+
+\subsection{Membros do Projeto}
+\begin{itemize}[leftmargin=1.5em]
+    \item Coordenador(a): TODO
+    \item Colaborador(es): TODO
+    \item Discente(s): TODO
+\end{itemize}
+
+\subsection{Cronograma do Projeto}
+{\small
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{|p{6.3cm}|*{6}{>{\centering\arraybackslash}p{1.0cm}|}}
+\hline
+\textbf{Atividade} & \textbf{M1} & \textbf{M2} & \textbf{M3} & \textbf{M4} & \textbf{M5} & \textbf{M6} \\
+\hline
+Revisão bibliográfica & X & X &  &  &  &  \\
+\hline
+Definição/refinamento do corpus ou amostra & X & X & X &  &  &  \\
+\hline
+Coleta de dados &  & X & X & X &  &  \\
+\hline
+Análise dos dados &  &  & X & X & X &  \\
+\hline
+Redação de relatório/artigo &  &  &  & X & X & X \\
+\hline
+\end{longtable}
+}
+
+\section{Plano de Trabalho}
+
+\subsection{Introdução/Justificativa}
+\textit{Limite sugerido pelo tutorial: até 9.000 caracteres.}
+
+TODO: apresentar o recorte do bolsista/voluntário, mostrando a pertinência do plano em relação aos objetivos maiores do projeto, sem duplicar o texto do projeto principal.
+
+\subsection{Objetivos}
+\textit{Limite sugerido pelo tutorial: até 9.000 caracteres.}
+
+\textbf{Objetivo geral}\\
+TODO.
+
+\vspace{0.5em}
+\textbf{Objetivos específicos}
+\begin{itemize}[leftmargin=1.5em]
+    \item TODO.
+    \item TODO.
+    \item TODO.
+\end{itemize}
+
+\subsection{Metodologia}
+\textit{Limite sugerido pelo tutorial: até 9.000 caracteres.}
+
+TODO: detalhar atividades executáveis por pesquisador iniciante, com linguagem clara, etapas viáveis e conexão direta com o problema do plano.
+
+\subsection{Referências}
+\textit{Limite sugerido pelo tutorial: até 9.000 caracteres.}
+
+TODO: incluir bibliografia atual, pertinente e acessível ao bolsista.
+
+\subsection{Cronograma do Plano de Trabalho}
+{\small
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{|p{6.3cm}|*{6}{>{\centering\arraybackslash}p{1.0cm}|}}
+\hline
+\textbf{Atividade} & \textbf{M1} & \textbf{M2} & \textbf{M3} & \textbf{M4} & \textbf{M5} & \textbf{M6} \\
+\hline
+Leitura orientada e fichamento & X & X &  &  &  &  \\
+\hline
+Treinamento metodológico & X & X & X &  &  &  \\
+\hline
+Execução da etapa prática &  & X & X & X &  &  \\
+\hline
+Organização e análise parcial dos resultados &  &  & X & X & X &  \\
+\hline
+Redação do relatório do bolsista &  &  &  & X & X & X \\
+\hline
+\end{longtable}
+}
+
+\section*{Checklist Rápido}
+\addcontentsline{toc}{section}{Checklist Rápido}
+
+\begin{itemize}[leftmargin=1.5em]
+    \item O resumo contextualiza tema, objeto, referências centrais, perguntas e objetivo geral.
+    \item A introdução/justificativa mostra estado da arte, diferencial e contribuição da pesquisa.
+    \item Os objetivos são coerentes com problema, método e cronograma.
+    \item A metodologia está clara, classificada e viável.
+    \item As referências estão citadas no texto e seguem ABNT.
+    \item O plano de trabalho não repete o projeto; ele recorta a atuação do discente.
+    \item O cronograma é exequível.
+\end{itemize}
+
+\end{document}
